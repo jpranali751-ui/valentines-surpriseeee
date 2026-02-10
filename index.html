@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en" class="h-full">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine's Week Card for Akshu 💖</title>
+<script src="https://cdn.tailwindcss.com"></script>
+...
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine's Week Card for Akshu 💕</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&amp;family=Quicksand:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      box-sizing: border-box;
+      font-family: 'Quicksand', sans-serif;
+    }
+    .dancing {
+      font-family: 'Dancing Script', cursive;
+    }
+    .page {
+      display: none;
+      min-height: 100%;
+      width: 100%;
+    }
+    .page.active {
+      display: flex;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+    @keyframes shake {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(-5deg); }
+      75% { transform: rotate(5deg); }
+    }
+    @keyframes sparkle {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.2); }
+    }
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      14% { transform: scale(1.3); }
+      28% { transform: scale(1); }
+      42% { transform: scale(1.3); }
+      70% { transform: scale(1); }
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+    @keyframes swing {
+      0%, 100% { transform: rotate(-3deg); }
+      50% { transform: rotate(3deg); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fall {
+      0% { top: -10%; opacity: 1; }
+      100% { top: 110%; opacity: 0.3; }
+    }
+    .float { animation: float 3s ease-in-out infinite; }
+    .pulse { animation: pulse 2s ease-in-out infinite; }
+    .shake { animation: shake 0.5s ease-in-out infinite; }
+    .sparkle { animation: sparkle 1.5s ease-in-out infinite; }
+    .heartbeat { animation: heartbeat 1.5s ease-in-out infinite; }
+    .bounce { animation: bounce 1s ease-in-out infinite; }
+    .swing { animation: swing 2s ease-in-out infinite; }
+    .fade-in-up { animation: fadeInUp 0.8s ease-out forwards; }
+    .flower {
+      position: absolute;
+      animation: fall linear infinite;
+      pointer-events: none;
+    }
+    .gift-box {
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+    .gift-box:hover {
+      transform: scale(1.05);
+    }
+    .btn-cute {
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    .btn-cute:hover {
+      transform: scale(1.1);
+      box-shadow: 0 10px 30px rgba(236, 72, 153, 0.4);
+    }
+    .gradient-bg {
+      background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 50%, #fbcfe8 100%);
+    }
+    .gradient-bg-2 {
+      background: linear-gradient(135deg, #fee2e2 0%, #fecaca 50%, #fca5a5 100%);
+    }
+    .gradient-bg-3 {
+      background: linear-gradient(135deg, #fef3c7 0%, #fde68a 50%, #fcd34d 100%);
+    }
+    .text-shadow {
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full overflow-x-hidden">
+  <div id="app" class="h-full w-full overflow-auto"><!-- Page 1: Gift Box -->
+   <div id="page1" class="page active gradient-bg flex-col items-center justify-center p-6 text-center">
+    <div class="float mb-6">
+     <svg class="w-48 h-48 gift-box" id="giftBox" viewbox="0 0 200 200"><defs>
+       <lineargradient id="boxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#ec4899" />
+        <stop offset="100%" style="stop-color:#be185d" />
+       </lineargradient>
+       <lineargradient id="ribbonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#fbbf24" />
+        <stop offset="100%" style="stop-color:#f59e0b" />
+       </lineargradient>
+      </defs> <!-- Box --> <rect x="30" y="80" width="140" height="100" rx="8" fill="url(#boxGrad)" /> <!-- Lid --> <rect x="20" y="60" width="160" height="30" rx="6" fill="url(#boxGrad)" class="lid" /> <!-- Ribbon Vertical --> <rect x="90" y="60" width="20" height="120" fill="url(#ribbonGrad)" /> <!-- Ribbon Horizontal --> <rect x="20" y="68" width="160" height="15" fill="url(#ribbonGrad)" /> <!-- Bow --> <ellipse cx="80" cy="50" rx="25" ry="18" fill="url(#ribbonGrad)" /> <ellipse cx="120" cy="50" rx="25" ry="18" fill="url(#ribbonGrad)" /> <circle cx="100" cy="55" r="12" fill="#f59e0b" /> <!-- Hearts --> <text x="50" y="140" font-size="24" fill="#fff">
+       💕
+      </text> <text x="120" y="130" font-size="20" fill="#fff">
+       💖
+      </text>
+     </svg>
+    </div>
+    <h1 class="dancing text-4xl md:text-5xl text-pink-600 mb-4 text-shadow">A Special Gift For You!</h1>
+    <p class="text-pink-500 text-lg mb-6 sparkle">✨ Tap the gift box to open ✨</p>
+    <div class="flex space-x-2 text-3xl heartbeat"><span>  </span><span>💕</span><span>💝</span>
+    </div>
+   </div><!-- Page 2: Happy Valentine's Message -->
+   <div id="page2" class="page gradient-bg flex-col items-center justify-center p-6 text-center">
+    <div class="heartbeat text-8xl mb-6">
+     💖
+    </div>
+    <h1 class="dancing text-4xl md:text-5xl text-pink-600 mb-4 fade-in-up text-shadow">Happy Valentine's Day Dear!</h1>
+    <div class="bg-white/70 rounded-3xl p-6 mx-4 shadow-xl max-w-md fade-in-up" style="animation-delay: 0.2s">
+     <p class="text-pink-600 text-xl mb-3">Dear Babee,</p>
+     <p class="text-pink-500 mb-2">You make my heart skip a beat! 💓</p>
+     <p class="text-pink-500 mb-2">Every moment with you is magical ✨</p>
+     <p class="text-pink-500 mb-2">You're the sweetest person I know 🍬</p>
+     <p class="text-pink-500">My heart belongs to you forever 💕</p>
+    </div>
+    <p class="text-pink-400 mt-6 bounce">👇 Tap below to continue 👇</p><button onclick="showPage(3)" class="btn-cute mt-4 bg-pink-500 text-white px-8 py-3 rounded-full text-lg font-semibold shadow-lg"> Next Page → </button>
+   </div><!-- Page 3: Valentine's Week Introduction -->
+   <div id="page3" class="page gradient-bg-2 flex-col items-center justify-center p-6 text-center">
+    <h1 class="dancing text-3xl md:text-4xl text-red-600 mb-6 text-shadow">Are You Ready For...</h1>
+    <h2 class="text-2xl md:text-3xl text-red-500 font-bold mb-6">7 Days of Valentine's Week? 💕</h2><!-- Cute Couple -->
+    <div class="flex items-center justify-center mb-6 float">
+     <svg viewbox="0 0 200 150" class="w-64 h-48"><!-- Girl --> <circle cx="65" cy="50" r="25" fill="#fecaca" /> <circle cx="58" cy="45" r="4" fill="#1f2937" /> <circle cx="72" cy="45" r="4" fill="#1f2937" /> <path d="M60 55 Q65 62 70 55" stroke="#ec4899" stroke-width="2" fill="none" /> <ellipse cx="65" cy="30" rx="28" ry="15" fill="#7c3aed" /> <path d="M40 35 Q65 20 90 35" stroke="#7c3aed" stroke-width="8" fill="none" /> <rect x="50" y="75" width="30" height="40" rx="5" fill="#ec4899" /> <circle cx="52" cy="50" r="3" fill="#fca5a5" /> <circle cx="78" cy="50" r="3" fill="#fca5a5" /> <!-- Boy --> <circle cx="135" cy="50" r="25" fill="#fde68a" /> <circle cx="128" cy="45" r="4" fill="#1f2937" /> <circle cx="142" cy="45" r="4" fill="#1f2937" /> <path d="M130 55 Q135 62 140 55" stroke="#ec4899" stroke-width="2" fill="none" /> <path d="M110 30 L135 25 L160 30 L155 45 L115 45 Z" fill="#1f2937" /> <rect x="120" y="75" width="30" height="40" rx="5" fill="#3b82f6" /> <!-- Heart between them --> <text x="90" y="70" font-size="24" class="heartbeat">
+       ❤️
+      </text>
+     </svg>
+    </div>
+    <p class="text-red-400 mb-6">7 special days, 7 special celebrations!</p>
+    <div class="flex gap-4"><button onclick="showNoMessage()" class="btn-cute bg-gray-400 text-white px-8 py-3 rounded-full text-lg font-semibold shadow-lg"> No 😅 </button> <button onclick="showPage(4)" class="btn-cute bg-red-500 text-white px-8 py-3 rounded-full text-lg font-semibold shadow-lg"> Yes! 💕 </button>
+    </div>
+    <div id="noMessage" class="hidden mt-4 bg-white/80 rounded-2xl p-4 shadow-lg">
+     <p class="text-red-500 font-semibold">Babee baby! 🥺</p>
+     <p class="text-red-400">You don't have any option to say NO!</p><button onclick="showPage(4)" class="btn-cute mt-3 bg-red-500 text-white px-12 py-4 rounded-full text-xl font-bold shadow-lg pulse"> YES! 💖     </button>
+    </div>
+   </div><!-- Page 4: Teddy Yes Button -->
+   <div id="page4" class="page gradient-bg-3 flex-col items-center justify-center p-6 text-center">
+    <div class="float mb-4">
+     <svg viewbox="0 0 150 150" class="w-40 h-40"><!-- Teddy Bear --> <circle cx="75" cy="90" r="45" fill="#d4a574" /> <circle cx="75" cy="55" r="35" fill="#d4a574" /> <circle cx="45" cy="35" r="15" fill="#d4a574" /> <circle cx="105" cy="35" r="15" fill="#d4a574" /> <circle cx="45" cy="35" r="8" fill="#c4956a" /> <circle cx="105" cy="35" r="8" fill="#c4956a" /> <circle cx="62" cy="50" r="5" fill="#1f2937" /> <circle cx="88" cy="50" r="5" fill="#1f2937" /> <ellipse cx="75" cy="62" rx="8" ry="6" fill="#8b5a3c" /> <path d="M68 72 Q75 80 82 72" stroke="#8b5a3c" stroke-width="2" fill="none" /> <ellipse cx="75" cy="100" rx="15" ry="12" fill="#c4956a" /> <circle cx="50" cy="110" r="12" fill="#d4a574" /> <circle cx="100" cy="110" r="12" fill="#d4a574" /> <!-- Heart --> <text x="60" y="130" font-size="20">
+          ️
+      </text>
+     </svg>
+    </div>
+    <h2 class="dancing text-3xl text-amber-700 mb-4 text-shadow">Say YES to celebrate with me!</h2>
+    <p class="text-amber-600 mb-6">This cute teddy wants you to say YES! 🧸</p><button onclick="showPage(5)" class="btn-cute bg-gradient-to-r from-pink-500 to-red-500 text-white px-16 py-5 rounded-full text-2xl font-bold shadow-xl heartbeat"> YES! I'm Ready! 💕 </button>
+   </div><!-- Page 5: Rose Day -->
+   <div id="page5" class="page flex-col items-center justify-center p-6 text-center" style="background: linear-gradient(135deg, #fce7f3 0%, #fdf2f8 50%, #fff1f2 100%);">
+    <div class="text-6xl mb-2">
+         
+    </div>
+    <h1 class="dancing text-4xl md:text-5xl text-rose-600 mb-2 text-shadow">Happy Rose Day!</h1>
+    <p class="text-rose-400 text-lg mb-4">February 7th</p><!-- Girl giving rose animation -->
+    <div class="float mb-4">
+     <svg viewbox="0 0 200 180" class="w-56 h-44"><!-- Girl --> <circle cx="100" cy="60" r="30" fill="#fecaca" /> <circle cx="90" cy="55" r="4" fill="#1f2937" /> <circle cx="110" cy="55" r="4" fill="#1f2937" /> <path d="M95 68 Q100 75 105 68" stroke="#ec4899" stroke-width="2" fill="none" /> <ellipse cx="100" cy="35" rx="32" ry="18" fill="#7c3aed" /> <rect x="80" y="90" width="40" height="50" rx="8" fill="#ec4899" /> <!-- Arm with rose --> <path d="M120 100 Q150 90 155 80" stroke="#fecaca" stroke-width="12" fill="none" stroke-linecap="round" /> <!-- Rose --> <circle cx="158" cy="75" r="12" fill="#e11d48" /> <circle cx="155" cy="72" r="8" fill="#f43f5e" /> <circle cx="161" cy="78" r="6" fill="#be123c" /> <line x1="158" y1="87" x2="158" y2="110" stroke="#22c55e" stroke-width="3" /> <ellipse cx="152" cy="95" rx="6" ry="3" fill="#22c55e" transform="rotate(-30 152 95)" /> <!-- Blush --> <circle cx="85" cy="65" r="5" fill="#fca5a5" opacity="0.6" /> <circle cx="115" cy="65" r="5" fill="#fca5a5" opacity="0.6" />
+     </svg>
+    </div>
+    <div class="bg-white/80 rounded-3xl p-5 mx-4 shadow-xl max-w-sm">
+     <p class="text-rose-600 text-xl font-semibold mb-2">For You, DIKU! 🌹</p>
+     <p class="text-rose-500">This rose is as beautiful as you, DIKU!</p>
+     <p class="text-rose-400 mt-2 text-sm">With love from Khushi 💕</p>
+    </div>
+    <p class="text-rose-400 mt-6 bounce">👇 Tap for next day 👇</p><button onclick="showPage(6)" class="btn-cute mt-3 bg-rose-500 text-white px-8 py-3 rounded-full text-lg font-semibold shadow-lg"> Next: Propose Day → </button>
+   </div><!-- Page 6: Propose Day -->
+   <div id="page6" class="page flex-col items-center justify-center p-6 text-center" style="background: linear-gradient(135deg, #fef3c7 0%, #fde68a 50%, #fcd34d 100%);">
+    <div class="text-6xl mb-2">
+     💍
+    </div>
+    <h1 class="dancing text-4xl md:text-5xl text-amber-700 mb-2 text-shadow">Happy Propose Day!</h1>
+    <p class="text-amber-500 text-lg mb-4">February 8th</p><!-- Girl proposing with ring -->
+    <div class="swing mb-4">
+     <svg viewbox="0 0 200 180" class="w-56 h-44"><!-- Girl on knee --> <circle cx="100" cy="50" r="28" fill="#fecaca" /> <circle cx="90" cy="45" r="4" fill="#1f2937" /> <circle cx="110" cy="45" r="4" fill="#1f2937" /> <path d="M95 58 Q100 65 105 58" stroke="#ec4899" stroke-width="2" fill="none" /> <ellipse cx="100" cy="28" rx="30" ry="16" fill="#7c3aed" /> <rect x="82" y="78" width="36" height="35" rx="6" fill="#ec4899" /> <!-- Kneeling pose --> <ellipse cx="85" cy="130" rx="15" ry="25" fill="#ec4899" /> <ellipse cx="115" cy="145" rx="12" ry="8" fill="#ec4899" /> <!-- Arms holding ring box --> <path d="M118 95 Q140 85 145 75" stroke="#fecaca" stroke-width="10" fill="none" stroke-linecap="round" /> <!-- Ring Box --> <rect x="135" y="60" width="30" height="25" rx="4" fill="#be123c" /> <rect x="138" y="55" width="24" height="8" rx="2" fill="#be123c" /> <!-- Ring --> <circle cx="150" cy="72" r="8" fill="#fbbf24" stroke="#f59e0b" stroke-width="2" /> <circle cx="150" cy="68" r="3" fill="#fff" /> <!-- Hearts --> <text x="160" y="50" font-size="16" class="sparkle">
+       💕
+      </text>
+     </svg>
+    </div>
+    <div class="bg-white/80 rounded-3xl p-5 mx-4 shadow-xl max-w-sm">
+     <p class="text-amber-700 text-2xl font-bold mb-3 dancing">I Love You, Babee! 💍</p>
+     <p class="text-amber-600 mb-2">Will you be mine forever?</p>
+     <p class="text-amber-500">You're my everything! 💖</p>
+    </div><button onclick="showPage(7)" class="btn-cute mt-6 bg-amber-500 text-white px-8 py-3 rounded-full text-lg font-semibold shadow-lg"> Next: Chocolate Day → </button>
+   </div><!-- Page 7: Chocolate Day -->
+   <div id="page7" class="page flex-col items-center justify-center p-6 text-center" style="background: linear-gradient(135deg, #fef3c7 0%, #d4a574 50%, #92400e 100%);">
+    <div class="text-6xl mb-2">
+     🍫
+    </div>
+    <h1 class="dancing text-4xl md:text-5xl text-amber-900 mb-2 text-shadow">Happy Chocolate Day!</h1>
+    <p class="text-amber-700 text-lg mb-4">February 9th</p><!-- Girl offering chocolate -->
+    <div class="bounce mb-4">
+     <svg viewbox="0 0 200 180" class="w-56 h-44"><!-- Girl --> <circle cx="100" cy="55" r="28" fill="#fecaca" /> <circle cx="90" cy="50" r="4" fill="#1f2937" /> <circle cx="110" cy="50" r="4" fill="#1f2937" /> <path d="M95 62 Q100 70 105 62" stroke="#ec4899" stroke-width="2" fill="none" /> <ellipse cx="100" cy="32" rx="30" ry="16" fill="#7c3aed" /> <rect x="80" y="83" width="40" height="50" rx="8" fill="#f472b6" /> <!-- Arms --> <path d="M80 95 Q50 100 45 90" stroke="#fecaca" stroke-width="10" fill="none" stroke-linecap="round" /> <path d="M120 95 Q150 100 155 90" stroke="#fecaca" stroke-width="10" fill="none" stroke-linecap="round" /> <!-- Chocolate box --> <rect x="55" y="75" width="90" height="30" rx="4" fill="#7c2d12" /> <rect x="60" y="80" width="20" height="20" rx="2" fill="#92400e" /> <rect x="82" y="80" width="20" height="20" rx="2" fill="#a16207" /> <rect x="104" y="80" width="20" height="20" rx="2" fill="#92400e" /> <rect x="126" y="80" width="15" height="20" rx="2" fill="#78350f" /> <!-- Bow --> <ellipse cx="100" cy="75" rx="15" ry="8" fill="#ec4899" /> <!-- Sparkles --> <text x="35" y="70" font-size="14" class="sparkle">
+       ✨
+      </text> <text x="155" y="70" font-size="14" class="sparkle">
+       ✨
+      </text>
+     </svg>
+    </div>
+    <div class="bg-white/90 rounded-3xl p-5 mx-4 shadow-xl max-w-sm">
+     <p class="text-amber-800 text-xl font-semibold mb-2">Sweet treats for my sweetheart! 🍫</p>
+     <p class="text-amber-600">You make life sweeter than chocolate!</p>
+    </div><button onclick="showPage(8)" class="btn-cute mt-6 bg-amber-700 text-white px-8 py-3 rounded-full text-lg font-semibold shadow-lg"> Next: Teddy Day → </button>
+   </div><!-- Page 8: Teddy Day -->
+   <div id="page8" class="page flex-col items-center justify-center p-6 text-center" style="background: linear-gradient(135deg, #fef3c7 0%, #fde68a 50%, #d4a574 100%);">
+    <div class="text-6xl mb-2">
+     🧸
+    </div>
+    <h1 class="dancing text-4xl md:text-5xl text-amber-800 mb-2 text-shadow">Happy Teddy Day!</h1>
+    <p class="text-amber-600 text-lg mb-4">February 10th</p><!-- Girl with teddy -->
+    <div class="float mb-4">
+     <svg viewbox="0 0 200 180" class="w-56 h-44"><!-- Girl --> <circle cx="70" cy="55" r="26" fill="#fecaca" /> <circle cx="62" cy="50" r="4" fill="#1f2937" /> <circle cx="78" cy="50" r="4" fill="#1f2937" /> <path d="M65 62 Q70 68 75 62" stroke="#ec4899" stroke-width="2" fill="none" /> <ellipse cx="70" cy="34" rx="28" ry="14" fill="#7c3aed" /> <rect x="52" y="81" width="36" height="45" rx="6" fill="#ec4899" /> <!-- Big Teddy --> <circle cx="140" cy="100" r="35" fill="#d4a574" /> <circle cx="140" cy="60" r="28" fill="#d4a574" /> <circle cx="115" cy="42" r="12" fill="#d4a574" /> <circle cx="165" cy="42" r="12" fill="#d4a574" /> <circle cx="115" cy="42" r="6" fill="#c4956a" /> <circle cx="165" cy="42" r="6" fill="#c4956a" /> <circle cx="130" cy="55" r="4" fill="#1f2937" /> <circle cx="150" cy="55" r="4" fill="#1f2937" /> <ellipse cx="140" cy="65" rx="6" ry="5" fill="#8b5a3c" /> <path d="M134 73 Q140 80 146 73" stroke="#8b5a3c" stroke-width="2" fill="none" /> <ellipse cx="140" cy="108" rx="12" ry="10" fill="#c4956a" /> <!-- Teddy arms --> <ellipse cx="110" cy="95" rx="10" ry="15" fill="#d4a574" /> <ellipse cx="170" cy="95" rx="10" ry="15" fill="#d4a574" /> <!-- Bow on teddy --> <ellipse cx="140" cy="78" rx="10" ry="5" fill="#ec4899" /> <!-- Girl hugging teddy --> <path d="M88 95 Q105 90 110 95" stroke="#fecaca" stroke-width="8" fill="none" stroke-linecap="round" /> <!-- Heart --> <text x="90" y="70" font-size="20" class="heartbeat">
+       💕
+      </text>
+     </svg>
+    </div>
+    <div class="bg-white/90 rounded-3xl p-5 mx-4 shadow-xl max-w-sm">
+     <p class="text-amber-700 text-xl font-semibold mb-2">A cuddly teddy for you! 🧸</p>
+     <p class="text-amber-600">Hug it when you miss me!     </p>
+    </div><button onclick="showPage(9)" class="btn-cute mt-6 bg-amber-600 text-white px-8 py-3 rounded-full text-lg font-semibold shadow-lg"> Next: Promise Day → </button>
+   </div><!-- Page 9: Promise Day -->
+   <div id="page9" class="page flex-col items-center justify-center p-6 text-center" style="background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 50%, #93c5fd 100%);">
+    <div class="text-6xl mb-2">
+     🤙
+    </div>
+    <h1 class="dancing text-4xl md:text-5xl text-blue-700 mb-2 text-shadow">Happy Promise Day!</h1>
+    <p class="text-blue-500 text-lg mb-4">February 11th</p><!-- Hands shaking/pinky promise -->
+    <div class="shake mb-4">
+     <svg viewbox="0 0 200 150" class="w-56 h-40"><!-- Left hand --> <path d="M20 80 Q40 70 60 75 L65 85 Q45 90 25 95 Z" fill="#fecaca" /> <rect x="60" y="70" width="12" height="35" rx="4" fill="#fecaca" /> <rect x="72" y="65" width="10" height="40" rx="3" fill="#fecaca" /> <rect x="82" y="68" width="9" height="37" rx="3" fill="#fecaca" /> <rect x="91" y="72" width="8" height="33" rx="3" fill="#fecaca" /> <!-- Right hand --> <path d="M180 80 Q160 70 140 75 L135 85 Q155 90 175 95 Z" fill="#fde68a" /> <rect x="128" y="70" width="12" height="35" rx="4" fill="#fde68a" /> <rect x="118" y="65" width="10" height="40" rx="3" fill="#fde68a" /> <rect x="109" y="68" width="9" height="37" rx="3" fill="#fde68a" /> <rect x="101" y="72" width="8" height="33" rx="3" fill="#fde68a" /> <!-- Pinky link --> <path d="M91 85 Q100 75 109 85" stroke="#f472b6" stroke-width="3" fill="none" /> <!-- Hearts --> <text x="85" y="55" font-size="24" class="heartbeat">
+       💕
+      </text> <text x="70" y="130" font-size="16" class="sparkle">
+       ✨
+      </text> <text x="115" y="130" font-size="16" class="sparkle">
+       ✨
+      </text>
+     </svg>
+    </div>
+    <div class="bg-white/90 rounded-3xl p-5 mx-4 shadow-xl max-w-sm">
+     <p class="text-blue-700 text-2xl font-bold mb-3 dancing">I Promise You, Babee! 🤙</p>
+     <div class="bg-blue-50 rounded-2xl p-4 text-left">
+      <p class="text-blue-600 mb-2">💙 I will always be with you</p>
+      <p class="text-blue-600 mb-2">💙 In your good and bad times</p>
+      <p class="text-blue-600 mb-2">💙 I will never leave your side</p>
+      <p class="text-blue-600">💙 I promise! Forever and always</p>
+     </div>
+    </div><button onclick="showPage(10)" class="btn-cute mt-6 bg-blue-500 text-white px-8 py-3 rounded-full text-lg font-semibold shadow-lg"> Next: Hug Day → </button>
+   </div><!-- Page 10: Hug Day -->
+   <div id="page10" class="page flex-col items-center justify-center p-6 text-center" style="background: linear-gradient(135deg, #fce7f3 0%, #fbcfe8 50%, #f9a8d4 100%);">
+    <div class="text-6xl mb-2">
+     🤗
+    </div>
+    <h1 class="dancing text-4xl md:text-5xl text-pink-700 mb-2 text-shadow">Happy Hug Day!</h1>
+    <p class="text-pink-500 text-lg mb-4">February 12th</p><!-- Two people hugging -->
+    <div class="pulse mb-4">
+     <svg viewbox="0 0 200 180" class="w-56 h-44"><!-- Girl --> <circle cx="80" cy="50" r="24" fill="#fecaca" /> <circle cx="72" cy="46" r="3" fill="#1f2937" /> <circle cx="88" cy="46" r="3" fill="#1f2937" /> <path d="M76 55 Q80 60 84 55" stroke="#ec4899" stroke-width="2" fill="none" /> <ellipse cx="80" cy="30" rx="26" ry="14" fill="#7c3aed" /> <rect x="65" y="74" width="30" height="45" rx="6" fill="#ec4899" /> <!-- Boy --> <circle cx="120" cy="50" r="24" fill="#fde68a" /> <circle cx="112" cy="46" r="3" fill="#1f2937" /> <circle cx="128" cy="46" r="3" fill="#1f2937" /> <path d="M116 55 Q120 60 124 55" stroke="#ec4899" stroke-width="2" fill="none" /> <path d="M96 32 L120 28 L144 32 L140 45 L100 45 Z" fill="#1f2937" /> <rect x="105" y="74" width="30" height="45" rx="6" fill="#3b82f6" /> <!-- Hugging arms --> <path d="M95 85 Q100 80 105 85" stroke="#fecaca" stroke-width="10" fill="none" stroke-linecap="round" /> <path d="M95 95 Q100 90 105 95" stroke="#fde68a" stroke-width="10" fill="none" stroke-linecap="round" /> <!-- Hearts around --> <text x="55" y="40" font-size="16" class="sparkle">
+       💕
+      </text> <text x="135" y="35" font-size="16" class="sparkle">
+       💕
+      </text> <text x="90" y="145" font-size="24" class="heartbeat">
+       💖
+      </text>
+     </svg>
+    </div>
+    <div class="bg-white/90 rounded-3xl p-5 mx-4 shadow-xl max-w-sm">
+     <p class="text-pink-700 text-xl font-semibold mb-2">A warm hug for you! 🤗</p>
+     <p class="text-pink-500">Sending you the tightest virtual hug!</p>
+    </div><button onclick="showPage(11)" class="btn-cute mt-6 bg-pink-500 text-white px-8 py-3 rounded-full text-lg font-semibold shadow-lg"> Next: Kiss Day → </button>
+   </div><!-- Page 11: Kiss Day -->
+   <div id="page11" class="page flex-col items-center justify-center p-6 text-center" style="background: linear-gradient(135deg, #fecdd3 0%, #fda4af 50%, #fb7185 100%);">
+    <div class="text-6xl mb-2">
+     💋
+    </div>
+    <h1 class="dancing text-4xl md:text-5xl text-rose-700 mb-2 text-shadow">Happy Kiss Day!</h1>
+    <p class="text-rose-500 text-lg mb-4">February 13th</p><!-- Two people kissing -->
+    <div class="float mb-4">
+     <svg viewbox="0 0 200 180" class="w-56 h-44"><!-- Girl --> <circle cx="75" cy="55" r="26" fill="#fecaca" /> <circle cx="65" cy="50" r="3" fill="#1f2937" /> <ellipse cx="85" cy="62" rx="4" ry="3" fill="#ec4899" /> <ellipse cx="75" cy="33" rx="28" ry="15" fill="#7c3aed" /> <rect x="58" y="81" width="34" height="45" rx="6" fill="#ec4899" /> <!-- Closed eyes (kissing) --> <path d="M62 50 Q67 47 72 50" stroke="#1f2937" stroke-width="2" fill="none" /> <!-- Boy --> <circle cx="125" cy="55" r="26" fill="#fde68a" /> <circle cx="135" cy="50" r="3" fill="#1f2937" /> <ellipse cx="115" cy="62" rx="4" ry="3" fill="#ec4899" /> <path d="M99 35 L125 30 L151 35 L147 48 L103 48 Z" fill="#1f2937" /> <rect x="108" y="81" width="34" height="45" rx="6" fill="#3b82f6" /> <!-- Closed eyes (kissing) --> <path d="M128 50 Q133 47 138 50" stroke="#1f2937" stroke-width="2" fill="none" /> <!-- Kiss mark --> <text x="92" y="65" font-size="16">
+       💋
+      </text> <!-- Hearts floating --> <text x="50" y="35" font-size="14" class="float">
+       💕
+      </text> <text x="140" y="30" font-size="14" class="float" style="animation-delay: 0.5s">
+       💕
+      </text> <text x="95" y="25" font-size="18" class="heartbeat">
+       ❤️
+      </text> <text x="85" y="150" font-size="20" class="sparkle">
+       ✨💖✨
+      </text>
+     </svg>
+    </div>
+    <div class="bg-white/90 rounded-3xl p-5 mx-4 shadow-xl max-w-sm">
+     <p class="text-rose-700 text-xl font-semibold mb-2">Muah! 💋</p>
+     <p class="text-rose-500">Sending you sweet kisses!</p>
+    </div><button onclick="showPage(12)" class="btn-cute mt-6 bg-rose-500 text-white px-8 py-3 rounded-full text-lg font-semibold shadow-lg"> Next: Valentine's Day! 💕 </button>
+   </div><!-- Page 12: Valentine's Day Proposal -->
+   <div id="page12" class="page flex-col items-center justify-center p-6 text-center" style="background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 50%, #fbcfe8 100%);">
+    <div class="heartbeat text-7xl mb-4">
+     💖
+    </div>
+    <h1 class="dancing text-4xl md:text-5xl text-pink-600 mb-2 text-shadow">Finally... Valentine's Day!</h1>
+    <p class="text-pink-500 text-lg mb-4">February 14th</p>
+    <div class="bg-white/90 rounded-3xl p-6 mx-4 shadow-xl max-w-sm mb-6">
+     <p class="text-pink-600 text-2xl font-bold mb-4 dancing">Babee...</p>
+     <p class="text-pink-500 text-xl mb-4">Will You Be My Valentine? 💕</p>
+     <div class="flex gap-4 justify-center"><button onclick="showAngryGirl()" class="btn-cute bg-gray-400 text-white px-6 py-2 rounded-full font-semibold"> No 😅 </button> <button onclick="showPage(14)" class="btn-cute bg-pink-500 text-white px-6 py-2 rounded-full font-semibold"> Yes! 💕 </button>
+     </div>
+    </div>
+    <div id="angryGirl" class="hidden">
+     <div class="swing mb-4">
+      <svg viewbox="0 0 150 150" class="w-40 h-40"><!-- Angry Girl --> <circle cx="75" cy="60" r="35" fill="#fecaca" /> <!-- Angry eyebrows --> <path d="M55 45 L70 52" stroke="#1f2937" stroke-width="3" fill="none" /> <path d="M95 45 L80 52" stroke="#1f2937" stroke-width="3" fill="none" /> <circle cx="62" cy="55" r="4" fill="#1f2937" /> <circle cx="88" cy="55" r="4" fill="#1f2937" /> <!-- Angry mouth --> <path d="M65 75 Q75 68 85 75" stroke="#ef4444" stroke-width="3" fill="none" /> <ellipse cx="75" cy="35" rx="38" ry="18" fill="#7c3aed" /> <rect x="55" y="95" width="40" height="40" rx="8" fill="#ec4899" /> <!-- Angry blush --> <circle cx="52" cy="65" r="6" fill="#fca5a5" /> <circle cx="98" cy="65" r="6" fill="#fca5a5" /> <!-- Steam --> <text x="30" y="35" font-size="16">
+        💢
+       </text> <text x="105" y="35" font-size="16">
+        💢
+       </text>
+      </svg>
+     </div>
+     <div class="bg-red-100 rounded-2xl p-4 mb-4">
+      <p class="text-red-600 font-bold">You are bad! 😤</p>
+      <p class="text-red-500">Why you say NO?</p>
+      <p class="text-red-500">You NEED to say YES! 💕</p>
+     </div><button onclick="showPage(14)" class="btn-cute bg-gradient-to-r from-pink-500 to-red-500 text-white px-12 py-4 rounded-full text-2xl font-bold shadow-xl pulse"> YES! 💖 </button>
+    </div>
+   </div><!-- Page 14: Congratulations -->
+   <div id="page14" class="page flex-col items-center justify-center p-6 text-center relative overflow-hidden" style="background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 50%, #fbcfe8 100%);">
+    <div id="flowersContainer" class="absolute inset-0 pointer-events-none"></div>
+    <div class="relative z-10">
+     <h1 class="dancing text-5xl md:text-6xl text-pink-600 mb-4 text-shadow heartbeat">Congratulations!</h1>
+     <h2 class="text-2xl text-pink-500 mb-4">My Boy! 💕</h2>
+     <div class="heartbeat text-8xl mb-6">
+      🎉💖🎉
+     </div>
+     <div class="bg-white/90 rounded-3xl p-6 mx-4 shadow-xl max-w-sm mb-6">
+      <p class="dancing text-3xl text-pink-600 mb-4">Happy Valentine's Day!</p>
+      <p class="text-pink-500 mb-2">You're officially my Valentine! 💕</p>
+      <p class="text-pink-500 mb-2">Thank you for saying YES! 🥰</p>
+      <p class="text-pink-400 text-sm">Forever yours, Khushi 💕</p>
+     </div><button onclick="showPage(15)" class="btn-cute bg-pink-500 text-white px-8 py-3 rounded-full text-lg font-semibold shadow-lg"> One Last Letter... 💌 </button>
+    </div>
+   </div><!-- Page 15: Final Letter -->
+   <div id="page15" class="page flex-col items-center justify-center p-4 text-center" style="background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 50%, #fff1f2 100%);">
+    <div class="text-5xl mb-4">
+     💌
+    </div>
+    <h1 class="dancing text-3xl md:text-4xl text-pink-600 mb-4 text-shadow">One Last Letter For You, Babee...</h1>
+    <div class="bg-white/95 rounded-3xl p-5 mx-2 shadow-2xl max-w-md">
+     <div class="bg-pink-50 rounded-2xl p-4 mb-4 text-left">
+      <p class="text-pink-700 text-lg leading-relaxed">"MANE KHABAR CHE BABY MAE TARA THI BO JHAGDO KARO PAN HAMAJ MAE TARA THI PREM TENA KARTI VADHARE KARU CHU" 💕</p>
+     </div>
+     <div class="border-t-2 border-pink-200 pt-4 mt-4">
+      <p class="text-pink-600 font-semibold mb-3">Mara special person mate ek special shayari :-</p>
+      <div class="bg-gradient-to-r from-pink-100 to-rose-100 rounded-2xl p-4 text-left">
+       <p class="text-pink-700 leading-relaxed text-lg">Tu sathe hoy to normal divas pan special bani jaay,<br>
+         Tu hase to maru dil pan hasva lagi jaay.<br><br>
+         Tari sathe bitavelu darek pal mari favourite memory bani jaay,<br>
+         Ane tari ek smile thi maro divas sundar bani jaay. ✨</p>
+      </div>
+     </div>
+     <div class="border-t-2 border-pink-200 pt-4 mt-4 mb-6">
+      <p class="text-pink-700 leading-relaxed italic text-lg">"Apdi vaat ni thay to mane adhuru lage chhe,<br>
+        tara vagar maru divas kharab thay jay chee DIKA!" 💕</p>
+     </div>
+     <div class="border-t-2 border-pink-200 pt-4">
+      <p class="dancing text-3xl text-pink-600 heartbeat">I Love You Babee! 💕</p>
+      <p class="text-pink-500 mt-2">Forever &amp; Always</p>
+      <p class="text-pink-400 text-sm mt-2">~ With all my love, Khushi 💕</p>
+     </div>
+    </div>
+    <div class="flex space-x-3 mt-6 text-4xl"><span class="sparkle">  </span> <span class="heartbeat">💕</span> <span class="sparkle">💖</span>
+    </div>
+   </div>
+  </div>
+  <script>
+    const defaultConfig = {
+      recipient_name: 'Babee',
+      sender_name: 'Khushi',
+      primary_color: '#ec4899',
+      secondary_color: '#fbcfe8',
+      text_color: '#831843'
+    };
+
+    let config = { ...defaultConfig };
+
+    function showPage(pageNum) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      const page = document.getElementById('page' + pageNum);
+      if (page) {
+        page.classList.add('active');
+        if (pageNum === 14) {
+          createFlowers();
+        }
+      }
+    }
+
+    function showNoMessage() {
+      document.getElementById('noMessage').classList.remove('hidden');
+    }
+
+    function showAngryGirl() {
+      document.getElementById('angryGirl').classList.remove('hidden');
+    }
+
+    function createFlowers() {
+      const container = document.getElementById('flowersContainer');
+      container.innerHTML = '';
+      const flowers = ['🌸', '🌺', '🌹', '💐', '🌷', '💮', '🏵️', '🌻', '💕', '💖', '✨'];
+      
+      for (let i = 0; i < 50; i++) {
+        const flower = document.createElement('div');
+        flower.className = 'flower';
+        flower.textContent = flowers[Math.floor(Math.random() * flowers.length)];
+        flower.style.left = Math.random() * 100 + '%';
+        flower.style.fontSize = (Math.random() * 20 + 15) + 'px';
+        flower.style.animationDuration = (Math.random() * 3 + 4) + 's';
+        flower.style.animationDelay = (Math.random() * 5) + 's';
+        container.appendChild(flower);
+      }
+    }
+
+    document.getElementById('giftBox').addEventListener('click', function() {
+      showPage(2);
+    });
+
+    // Initialize Elements SDK
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange: async (newConfig) => {
+          config = { ...config, ...newConfig };
+        },
+        mapToCapabilities: (cfg) => ({
+          recolorables: [],
+          borderables: [],
+          fontEditable: undefined,
+          fontSizeable: undefined
+        }),
+        mapToEditPanelValues: (cfg) => new Map([
+          ['recipient_name', cfg.recipient_name || defaultConfig.recipient_name],
+          ['sender_name', cfg.sender_name || defaultConfig.sender_name]
+        ])
+      });
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9cbd7a40a379854f',t:'MTc3MDc0NjEyNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+</body>
+</html>
